@@ -6,5 +6,6 @@
   "enabledCssSnippets": [
     "spacing-fix",
     "reminder"
-  ]
+  ],
+  "showRibbon": true
 }
